@@ -8,7 +8,7 @@ import spring_7_DI.services.GreetingService;
 public class SetterInjectedController {
 
     private GreetingService greetingService;
-    
+
     @Autowired
     public void setGreetingService(GreetingService greetingService) {
         this.greetingService = greetingService;
